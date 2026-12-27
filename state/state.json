@@ -1,9 +1,9 @@
 {
   "heartbeat": "2026-12-14T19:12:39+00:00",
-  "last_tick": "2026-12-27T08:21:52+00:00",
+  "last_tick": "2026-12-27T14:03:53+00:00",
   "platform_last": {
-    "tiktok": "2026-12-26T15:15:55+00:00",
-    "youtube": "2026-12-26T15:15:55+00:00"
+    "tiktok": "2026-12-27T14:03:53+00:00",
+    "youtube": "2026-12-27T14:03:53+00:00"
   },
   "posts": {
     "2026-11-11-01-train-like-a-beast": {
@@ -67,6 +67,26 @@
             "youtube": {
               "at": "2026-11-12T14:02:32+00:00",
               "id": "6af5c6f98c721512231fbb4a",
+              "status": "published",
+              "url": "https://publish.buffer.com/"
+            }
+          }
+        },
+        {
+          "created": "2026-12-27T14:03:53+00:00",
+          "done": true,
+          "due": "2026-12-27T14:00:00+00:00",
+          "kind": "evergreen",
+          "platforms": {
+            "tiktok": {
+              "at": "2026-12-27T14:03:53+00:00",
+              "id": "6b311acc3e18cd5004b478e4",
+              "status": "published",
+              "url": "https://publish.buffer.com/"
+            },
+            "youtube": {
+              "at": "2026-12-27T14:03:53+00:00",
+              "id": "6b311acabdeb193644ba7a87",
               "status": "published",
               "url": "https://publish.buffer.com/"
             }
